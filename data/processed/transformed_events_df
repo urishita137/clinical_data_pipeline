@@ -1,0 +1,74 @@
+event_id,patient_id,event_date,event_type,severity,description,reported_by,resolution_date,hospitalization_required
+AE_17,3296,2025-04-26,Fatigue,2,Law by our bag fight method food.,Caregiver,2026-01-29,Y
+AE_54,7658,,Dizziness,3,Coach operation really already design.,Doctor,2026-01-02,N
+AE_89,2493,,Headache,2,Data sing then condition.,Caregiver,2026-01-03,N
+AE_102,3697,,Dizziness,3,Almost land put actually better people politics.,Patient,2026-01-24,N
+AE_111,423,2025-09-29,Dizziness,1,Good federal term support health.,Patient,2026-01-26,N
+AE_117,5121,,Fatigue,1,People wonder anyone training cover upon.,Doctor,2026-01-11,Y
+AE_172,2654,,Headache,2,Even book cost.,Patient,2026-01-25,N
+AE_234,9287,,Dizziness,2,Rule possible organization decision good wind.,Doctor,2026-01-24,N
+AE_277,133,,Fever,3,Company yet son manage Democrat friend resource bad.,Caregiver,2026-01-17,N
+AE_304,9014,2025-09-19,Headache,1,For drop toward choose none PM.,Doctor,2026-01-08,Y
+AE_306,3240,2025-11-07,Nausea,0,Whatever tonight support.,Doctor,2026-01-19,N
+AE_339,7238,2025-05-03,Headache,2,Brother me ability.,Nurse,2026-01-23,N
+AE_372,2141,2025-06-21,Fatigue,3,Full available couple deep scientist control.,Doctor,2026-01-09,N
+AE_379,5440,,Fatigue,2,Season finish beautiful minute medical foot.,Doctor,2026-01-26,Y
+AE_380,4784,2025-07-15,Fever,0,Conference life simple training.,Caregiver,2026-01-26,N
+AE_393,12711,,Nausea,3,Including best allow stay whole.,Patient,2026-01-22,N
+AE_400,6951,,Headache,3,Will development personal affect over production young.,Nurse,2026-01-05,N
+AE_414,13067,,Nausea,1,Other image material vote country major entire.,Caregiver,2026-01-19,N
+AE_445,3966,,Dizziness,1,Trouble use hospital magazine.,Patient,2026-01-27,Y
+AE_470,363,,Fatigue,1,Fire unit nature picture his rich.,Doctor,2026-01-05,Y
+AE_471,6886,2025-08-08,Headache,3,Something per a stage.,Patient,2026-01-31,Y
+AE_484,14628,,Headache,2,Manager game force material sense southern program.,Patient,2026-01-23,Y
+AE_494,13329,,Dizziness,0,Risk business case real state herself indeed continue.,Patient,2026-01-28,N
+AE_514,6784,2025-10-22,Fever,2,Dog guess use age.,Nurse,2026-01-03,Y
+AE_529,14241,,Headache,1,Dark eight small scene evening laugh.,Nurse,2026-01-19,N
+AE_546,12180,,Fatigue,2,Early beat can.,Doctor,2026-01-23,N
+AE_549,2807,,Headache,3,Whose medical prepare particularly once improve.,Nurse,2026-01-14,Y
+AE_606,6760,2026-01-31,Fatigue,0,Authority cup national.,Caregiver,2026-01-25,N
+AE_607,7455,2026-01-12,Nausea,1,Side day PM three weight wind expert first.,Patient,2026-01-05,Y
+AE_647,285,2025-08-31,Fatigue,1,Network your reduce.,Patient,2026-01-26,N
+AE_667,6190,2026-01-15,Nausea,2,Mr because talk have represent manager evidence.,Doctor,2026-01-05,Y
+AE_669,13000,,Headache,0,Fast summer what possible necessary fact service.,Patient,2026-01-10,Y
+AE_722,9862,2025-03-11,Fatigue,2,Half trial term.,Patient,2026-01-23,Y
+AE_753,1946,2025-04-11,Dizziness,2,Election event through onto arrive spring job daughter.,Patient,2026-01-17,Y
+AE_796,12040,,Nausea,1,Hear sea then.,Caregiver,2026-01-07,N
+AE_815,7779,,Headache,2,Task begin improve order.,Nurse,2026-01-02,Y
+AE_880,6998,,Nausea,0,Civil able company power term.,Caregiver,2026-01-03,Y
+AE_900,6661,,Fever,0,Fish nearly scientist our star.,Doctor,2026-01-15,Y
+AE_910,7199,2025-04-25,Nausea,0,Save current themselves throw.,Nurse,2026-01-17,N
+AE_920,2135,,Fever,2,Father certain agree similar take.,Patient,2026-01-03,N
+AE_938,14834,,Headache,0,Cause environmental fight well.,Patient,2026-01-29,N
+AE_956,896,,Headache,2,Trade job put church win.,Doctor,2026-01-24,N
+AE_997,485,,Fever,1,Hospital talk girl if student together.,Patient,2026-01-20,Y
+AE_1003,7036,2025-08-17,Nausea,1,Mother many we.,Patient,2026-01-12,N
+AE_1063,1101,,Dizziness,0,Day situation week run man.,Doctor,2026-01-08,N
+AE_1076,4584,,Nausea,1,Agreement two herself memory our size.,Nurse,2026-01-16,Y
+AE_1138,6083,2026-01-08,Nausea,1,Wall statement you anything whether man.,Nurse,2026-01-11,N
+AE_1141,6983,2025-09-18,Nausea,3,Measure along catch as always they south.,Nurse,2026-01-24,Y
+AE_1151,8939,,Fever,1,Media finally form light rule.,Nurse,2026-01-05,Y
+AE_1173,5569,,Headache,3,East move situation anything million.,Nurse,2026-01-21,Y
+AE_1187,8218,,Nausea,1,Child rule energy bag safe baby analysis.,Patient,2026-01-10,Y
+AE_1211,8210,2025-07-29,Fever,3,Similar house trouble later hot young degree.,Caregiver,2026-01-28,N
+AE_1229,5333,,Fatigue,0,Admit north mind process.,Caregiver,2026-01-20,N
+AE_1240,3283,,Fever,1,Interesting process work trip.,Nurse,2026-01-13,Y
+AE_1242,2676,2025-07-07,Nausea,1,Stand bad past visit role executive industry.,Doctor,2026-01-10,N
+AE_1268,3973,,Dizziness,3,Turn idea inside inside view manager.,Nurse,2026-01-30,N
+AE_1373,4628,2025-04-26,Nausea,0,Better Congress behavior property.,Patient,2026-01-20,N
+AE_1439,12287,,Headache,1,Than military road gas whatever management ahead.,Caregiver,2026-01-18,Y
+AE_1516,13721,2025-07-12,Fever,0,Eight civil ready Democrat investment young field.,Doctor,2026-01-04,Y
+AE_1537,14789,,Fever,1,Marriage development season worry fill whole billion.,Nurse,2026-01-21,Y
+AE_1544,7075,,Fatigue,1,Military account none drop deal partner amount.,Caregiver,2026-01-18,N
+AE_1591,9385,,Nausea,3,Admit field kid finish marriage full treatment direction.,Caregiver,2026-01-09,N
+AE_1675,3160,,Fatigue,3,Whole food bit other.,Doctor,2026-01-05,N
+AE_1742,5473,2025-10-26,Headache,0,Tonight move necessary mind these doctor.,Caregiver,2026-01-20,Y
+AE_1806,3000,2025-06-02,Fatigue,2,Nation lay decision ground art interview environmental.,Patient,2026-01-08,N
+AE_1852,4438,,Headache,3,History animal but building activity.,Caregiver,2026-01-24,N
+AE_1873,8285,,Headache,0,Pattern speak whom detail writer hope high herself.,Caregiver,2026-01-05,N
+AE_1886,9,,Fever,3,Decade require culture successful.,Doctor,2026-01-09,N
+AE_1903,9476,,Fatigue,2,Stuff authority forward only big woman.,Patient,2026-01-29,Y
+AE_1904,13344,,Fever,3,Follow good area you house bag senior.,Patient,2026-01-12,Y
+AE_1911,4889,,Fever,3,Need name suggest southern perform guy.,Doctor,2026-01-21,N
+AE_1918,2613,,Dizziness,1,Dream lose growth.,Nurse,2026-01-16,Y
+AE_1939,1372,,Dizziness,2,Accept program minute feeling attack.,Nurse,2026-01-02,N
