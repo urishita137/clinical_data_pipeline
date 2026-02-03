@@ -1,0 +1,177 @@
+2026-02-02 10:53:57,527 | __main__ | INFO | logging has started
+2026-02-02 11:05:07,521 | ingest_patients | INFO | Starting patient ingestion
+2026-02-02 11:05:07,560 | file_handler | INFO | Read CSV: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\raw\patient_enrollment_data.csv
+2026-02-02 11:05:07,578 | file_handler | INFO | Wrote CSV: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\staging\ingest_patients.csv
+2026-02-02 11:05:07,578 | ingest_patients | INFO | Patients ingestion completed successfully
+2026-02-02 11:17:39,967 | ingest_events | INFO | Starting patient ingestion
+2026-02-02 11:17:40,071 | file_handler | INFO | Read JSON: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\raw\adverse_events.json
+2026-02-02 11:17:40,081 | file_handler | INFO | Wrote CSV: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\staging\ingest_events.csv
+2026-02-02 11:17:40,082 | ingest_events | INFO | Patients ingestion completed successfully
+2026-02-02 11:22:04,199 | ingest_labs | INFO | Starting lab ingestion
+2026-02-02 11:22:06,595 | file_handler | INFO | Read Excel: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\raw\lab_results.xlsx
+2026-02-02 11:22:06,664 | file_handler | INFO | Wrote CSV: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\staging\ingest_labs.csv
+2026-02-02 11:22:06,665 | ingest_labs | INFO | Labs ingestion completed successfully
+2026-02-02 11:25:52,687 | ingest_sites | INFO | Starting sites ingestion
+2026-02-02 11:25:52,688 | file_handler | ERROR | Failed to read CSV C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\raw\sites_information.csv: [Errno 2] No such file or directory: 'C:\\Users\\Urishita Gupta\\OneDrive\\Desktop\\clinical_data_pipeline\\data\\raw\\sites_information.csv'
+2026-02-02 11:25:52,688 | ingest_sites | ERROR | Sites ingestion failed
+Traceback (most recent call last):
+  File "C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\src\ingestion\ingest_sites.py", line 27, in ingest_sites
+    df = read_csv(RAW_PATH)
+         ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\src\utils\file_handler.py", line 15, in read_csv
+    df = pd.read_csv(path)
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\common.py", line 926, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Urishita Gupta\\OneDrive\\Desktop\\clinical_data_pipeline\\data\\raw\\sites_information.csv'
+2026-02-02 11:27:55,812 | ingest_sites | INFO | Starting sites ingestion
+2026-02-02 11:27:55,813 | file_handler | ERROR | Failed to read CSV C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\raw\sites_information.csv: [Errno 2] No such file or directory: 'C:\\Users\\Urishita Gupta\\OneDrive\\Desktop\\clinical_data_pipeline\\data\\raw\\sites_information.csv'
+2026-02-02 11:27:55,813 | ingest_sites | ERROR | Sites ingestion failed
+Traceback (most recent call last):
+  File "C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\src\ingestion\ingest_sites.py", line 27, in ingest_sites
+    df = read_csv(RAW_PATH)
+         ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\src\utils\file_handler.py", line 15, in read_csv
+    df = pd.read_csv(path)
+         ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\parsers\readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "C:\Users\Urishita Gupta\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\common.py", line 926, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Urishita Gupta\\OneDrive\\Desktop\\clinical_data_pipeline\\data\\raw\\sites_information.csv'
+2026-02-02 11:28:33,232 | ingest_sites | INFO | Starting sites ingestion
+2026-02-02 11:28:33,304 | file_handler | INFO | Read CSV: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\raw\site_information.csv
+2026-02-02 11:28:33,313 | file_handler | INFO | Wrote CSV: C:\Users\Urishita Gupta\OneDrive\Desktop\clinical_data_pipeline\data\staging\ingest_sites.csv
+2026-02-02 11:28:33,321 | ingest_sites | INFO | Sites ingestion completed successfully
+2026-02-02 19:08:01,694 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 19:08:01,782 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:14:33,396 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:14:33,446 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:15:47,151 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:15:47,163 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:16:20,559 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:16:20,569 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:16:20,633 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:16:20,658 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:17:14,444 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:17:14,455 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:17:14,513 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:17:14,515 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:17:38,791 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:17:38,801 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:17:38,857 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:17:38,860 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:18:26,897 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:18:26,907 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:18:26,965 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:18:26,968 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:18:51,135 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:18:51,143 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:18:51,203 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:18:51,208 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:18:51,365 | orchestration | INFO | Data has been enriched
+2026-02-02 20:43:46,594 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:43:46,603 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:43:46,662 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:43:46,665 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:43:46,810 | orchestration | INFO | Data has been enriched
+2026-02-02 20:45:30,191 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-02 20:45:30,200 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-02 20:45:30,260 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-02 20:45:30,263 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-02 20:45:30,410 | orchestration | INFO | Data has been enriched
+2026-02-02 20:45:30,434 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:25:09,160 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:25:09,173 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:25:09,237 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:25:09,241 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:25:09,449 | orchestration | INFO | Data has been enriched
+2026-02-03 09:25:09,515 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:26:55,247 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:26:55,256 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:26:55,318 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:26:55,322 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:26:55,477 | orchestration | INFO | Data has been enriched
+2026-02-03 09:26:55,505 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:27:25,460 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:27:25,482 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:27:25,544 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:27:25,547 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:27:25,717 | orchestration | INFO | Data has been enriched
+2026-02-03 09:27:25,788 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:27:25,790 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:27:57,921 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:27:57,929 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:27:57,995 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:27:58,000 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:27:58,181 | orchestration | INFO | Data has been enriched
+2026-02-03 09:27:58,217 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:27:58,218 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:28:14,319 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:28:14,330 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:28:14,415 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:28:14,418 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:28:14,679 | orchestration | INFO | Data has been enriched
+2026-02-03 09:28:14,702 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:28:14,704 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:35:56,290 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:35:56,302 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:35:56,370 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:35:56,403 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:35:56,569 | orchestration | INFO | Data has been enriched
+2026-02-03 09:35:56,604 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:35:56,606 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:37:00,989 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:37:00,997 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:37:01,061 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:37:01,067 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:37:01,342 | orchestration | INFO | Data has been enriched
+2026-02-03 09:37:01,368 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:37:01,369 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:39:01,542 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:39:01,552 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:39:01,612 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:39:01,615 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:39:01,805 | orchestration | INFO | Data has been enriched
+2026-02-03 09:39:01,865 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:39:01,866 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:39:44,058 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:39:44,108 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:39:44,184 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:39:44,188 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:39:44,384 | orchestration | INFO | Data has been enriched
+2026-02-03 09:39:44,407 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:39:44,408 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:45:18,781 | orchestration | INFO | Ingest_patients has been cleaned
+2026-02-03 09:45:18,790 | orchestration | INFO | Ingest_events has been cleaned
+2026-02-03 09:45:18,856 | orchestration | INFO | Ingest_labs has been cleaned
+2026-02-03 09:45:18,860 | orchestration | INFO | Ingest_sites has been cleaned
+2026-02-03 09:45:19,009 | orchestration | INFO | Data has been enriched
+2026-02-03 09:45:19,082 | orchestration | INFO | Patients has been transformed and quarantined
+2026-02-03 09:45:19,083 | orchestration | INFO | Sites has been transformed and quarantined
+2026-02-03 09:45:19,130 | orchestration | INFO | Events has been transformed and quarantined
+2026-02-03 09:45:19,280 | orchestration | INFO | Labs has been transformed and quarantined

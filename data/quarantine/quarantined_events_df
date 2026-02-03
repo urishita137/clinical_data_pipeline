@@ -1,0 +1,1 @@
+event_id,patient_id,event_date,event_type,severity,description,reported_by,resolution_date,hospitalization_required
